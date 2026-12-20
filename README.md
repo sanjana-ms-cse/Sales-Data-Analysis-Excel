@@ -1,6 +1,5 @@
-# Sales-Data-Analysis-Microsoft Excel
-Sales data analysis and dashboard using Microsoft Excel
 # Sales Data Analysis using Microsoft Excel
+Sales data analysis and dashboard using Microsoft Excel
 
 ## Project Overview
 This project analyzes sales data using Microsoft Excel to understand sales performance across different regions and product categories.
